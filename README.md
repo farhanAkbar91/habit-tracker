@@ -1,4 +1,4 @@
-# flutter_application_1
+# habit_tracker
 
 A new Flutter project.
 
